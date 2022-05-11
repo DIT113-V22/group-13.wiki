@@ -1,4 +1,4 @@
-# Project development cycle
+
 The project has been developed through eight working weeks which were split into four project sprints. Before starting each sprint, the project team came up with the sprint plans as well as relevant requirements and acceptance criteria by creating user stories. After completing construction steps, each feature has been tested and reviewed internally to ensure the quality of the developed software.
 
 ## Sprint plan
