@@ -1,5 +1,5 @@
 ## Objective
-The goal of this first feature is to build a foundation of the project by creating a vehicle with most basic mobility functionalities.
+To build a foundation of the project by creating a vehicle with most basic mobility functionalities.
 
 ## Description
 What is the most important functionality of a vehicle? To move! To achieve the project goal, it is essential to have a car which moves just like a car in real life does. Although our project aims to develop a car with a smart software that suppost assistance driving, it is always start with a classical example to begin with.
