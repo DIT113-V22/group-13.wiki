@@ -6,6 +6,8 @@ Now we have a car in the emulator, and we also have the code ready to move the c
 
 For these reasons, we developed a controller with a form of a joystick which enable you to move to eight direction. As it usually is in the game, you accelerate by pulling the joystick outwards and stop movement by letting the joystick off. Plus, we have some extra buttons to help assistance-driving.
 
+Most of all, we want you to have a smooth driving experience where the car moves as you control it almost in no time. For this purpose, we prepare a local MQTT connection so that you can drive the car via controller with a stable internet connection. Now you can drive the car on your computer with the controller on your mobile device! Cool, isn't it?
+
 
 ## Requirements
 ### Functional Requirements:
