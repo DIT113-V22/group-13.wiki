@@ -5,4 +5,4 @@
 
 
 ## Non-Functional Requirements
-- The documentations shall be thoroughout; every user shall be able to execute and utilize all functionality of the application by reading the user manual and reading a demonstration video.
+- The documentations shall be throughout; every user shall be able to execute and utilize all functionality of the application by reading the user manual and reading a demonstration video.
