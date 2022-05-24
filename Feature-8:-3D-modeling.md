@@ -1,9 +1,14 @@
-Functional Requirements
+## Objective
+To create a larger map which will include elements that will be able to test all the assisted driving features of the car.
 
-1. The user should be able to choose from different looking cars in the emulator.
+## Description
+The car can drive on a map that resembles the area "inom Vallgraven" in Gothenburg. The map includes different types of obstacles like moving vehicles, still-standing vehicles, trees and a cliff-like object (bridge). This map simulates a more realistic driving scenario and serves the purpose of showing how it could look like using our assited driving feature in the real world. 
 
-Non-Functional Requirements
+## Functional Requirements
+1. The user shall be able drive the car in a map based on a real place that simulates a real driving scenario.
 
-1. The cars 3D modeled for the emulator shall resemble real cars.
-2. The circuits should resemble realistic settings.
-3. The moving obstacles should ressemble vehicles.
+## Non-Functional Requirements
+
+1. The map shall include buildings, vehicles, trees and a bridge.
+2. The map shall resemble a realistic setting.
+3. The moving obstacles shall resemble vehicles.
