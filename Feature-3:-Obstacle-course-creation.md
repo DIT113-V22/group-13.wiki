@@ -1,5 +1,5 @@
 ## Objective
-
+Create maps with obstacles to test the features of the car.
 ## Description
 Now that we have a vehicle with basic functionalities ready, it's time to create a map with a driving environment that resembles the real-life! The map has fixed obstacles and moving obstacles such as buildings and other cars. As there is a technical limitation of what a car in an emulator can do, we got an inspiration from racing games and designed the car to move like in a game. 
 
