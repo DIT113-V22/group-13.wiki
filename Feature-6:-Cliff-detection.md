@@ -1,7 +1,13 @@
-Functional Requirements:
+## Objective
+Mod the car to have angled sensors.
+
+## Description
+For the car to able to detect steep declines/cliff-like objects it needs to be modded to include angled sensors. Therefore 5 additional sensors are added both to the front and the back of the car that are angled downwards. These sensors will be able to detect if the car is approaching a steep decline/cliff. 
+
+## Functional Requirements:
 1. The car emulator mod shall allow the sensors to be angled.
 2. The car shall have angled sensors on the front and back of the car.
-3. The angled sensors shall be able to detect a decline within a specified amount of units from the car
+3. The angled sensors shall be able to detect a decline.
 
-Non-Functional Requirements:
+## Non-Functional Requirements:
 1. The sensors shall give accurate and reliable information.
