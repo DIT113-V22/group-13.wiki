@@ -1,3 +1,4 @@
+![](https://github.com/DIT113-V22/group-13/blob/master/misc/snaildrive_round.png)
 # Welcome to the SnailDrive wiki!
 
 # About SnailDrive Project
