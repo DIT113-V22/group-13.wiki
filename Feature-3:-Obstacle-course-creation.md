@@ -1,7 +1,9 @@
 ## Objective
 
 ## Description
-Now that we have a vehicle with basic functionalities ready, it's time to create a map with driving environment that resembles the real-life! The map has fixed obstacles and moving obstacles such as buildings and other cars. As there is a technical limitation of what a car in an emulator can do, we got an inspiration from racing games and designed the car to move like in a game. 
+Now that we have a vehicle with basic functionalities ready, it's time to create a map with a driving environment that resembles the real-life! The map has fixed obstacles and moving obstacles such as buildings and other cars. As there is a technical limitation of what a car in an emulator can do, we got an inspiration from racing games and designed the car to move like in a game. 
+
+The maps shall include features and elements that will be able to test all of the assisted driving features. Therefore the maps include still-standing and moving obstacles as well as like cliff-like objects, these three different types of obstacles will be handled by the assisted driving features and because of that you will be able to navigate through these maps with ease.   
 
 
 ## Requirements
