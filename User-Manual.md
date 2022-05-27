@@ -1,5 +1,3 @@
-# USER MANUAL
-
 The following page includes instructions on how to make use of the software developed by Group 13. 
 
 [**Author**](https://github.com/JuanDoesCoding)
