@@ -11,12 +11,12 @@ For the last, the controller should be connected to the emulator. To do this, we
 
 ## Requirements
 ### Functional Requirements:
-1. The application shall feature simple navigation controls.
-2. The application shall be able to connect to the car.
-3. The car shall be navigable with the implemented car control Application.
+1. [The application shall feature simple navigation controls.](https://github.com/DIT113-V22/group-13/issues/13)
+2. [The application shall be able to connect to the car.](https://github.com/DIT113-V22/group-13/issues/14)
+3. [The car shall be navigable with the implemented car control Application.](https://github.com/DIT113-V22/group-13/issues/14)
 
 ### Non-Functional Requirements:
-1. The car shall be responsive to user input from the application.
+1. [The car shall be responsive to user input from the application.](https://github.com/DIT113-V22/group-13/issues/15)
 
 ## Finished product:
 ![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/Application.png)
