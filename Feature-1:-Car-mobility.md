@@ -14,10 +14,10 @@ To ensure that our car has all the abovementioned functionalities, they are spli
 ### Functional Requirements 
 
 1. [The car shall be able to move in two directions.](https://github.com/DIT113-V22/group-13/issues/7) 
-2. [The car shall be able to turn while moving.]
-3. [The car shall be able to rotate while standing still.]
-4. [The car shall move slower whilst turning.]
-5. [The car shall be navigable with the WASD controls on a keyboard.]
+2. [The car shall be able to turn while moving.](https://github.com/DIT113-V22/group-13/issues/12)
+3. [The car shall be able to rotate while standing still.](https://github.com/DIT113-V22/group-13/issues/16)
+4. [The car shall be navigable with the WASD controls on a keyboard.](https://github.com/DIT113-V22/group-13/issues/12)
+>Note: feature 4 was implemented with feature 2
 
 ### Non-Functional Requirements
 1. The car shall be responsive to user input.
