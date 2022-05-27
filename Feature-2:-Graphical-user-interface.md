@@ -17,6 +17,6 @@ For the last, the controller should be connected to the emulator. To do this, we
 
 ### Non-Functional Requirements:
 1. [The car shall be responsive to user input from the application.](https://github.com/DIT113-V22/group-13/issues/15)
-
+>Note: although it wasn't the primary aim, the UI improvement also made quality improvements to the responsiveness of the car
 ## Finished product:
 ![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/Application.png)
