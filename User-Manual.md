@@ -2,6 +2,8 @@
 
 The following page includes instructions on how to make use of the software developed by Group 13. 
 
+[**Author**](https://github.com/JuanDoesCoding)
+
 
 ## [Files](https://github.com/DIT113-V22/group-13)
 - **Car Control Folder**: Contains all Java files that make up the application to control the car, In order to make use of it, its necessary to have installed **Android Studio** and select the emulator phone **Pixel 2 API 29**, as this model is compatible with **Paho Eclipse**, the preferred library for the use of MQTT
