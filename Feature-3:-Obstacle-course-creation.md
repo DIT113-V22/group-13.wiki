@@ -10,9 +10,9 @@ The maps shall include features and elements that will be able to test all of th
 ### Functional Requirements:
 1. [The application shall provide a course with fixed obstacles.](https://github.com/DIT113-V22/group-13/issues/9)
 2. [The map shall be navigable with the features implemented in milestone 1 and milestone 2.](https://github.com/DIT113-V22/group-13/issues/9)
-3. The car shall respawn if it would happen to fall off the map.
-4.[The map shall have a clear finish line](https://github.com/DIT113-V22/group-13/issues/8)
-> Note: functional requirement 3 was not necessary to implement as SMCE offers a single spawn point and the user can easily manually respawn the car in a safe location.
+3. [The map shall have a clear finish line](https://github.com/DIT113-V22/group-13/issues/8)
+4. The car shall respawn if it would happen to fall off the map.
+> Note: functional requirement 4 was not necessary to implement as SMCE offers a single spawn point and the user can easily manually respawn the car in a safe location.
 
 ### Non-Functional Requirements:
 1. The location, distance and boundaries of fixed obstacles should be clear and consistent with emulator physics and the user's perspective.
