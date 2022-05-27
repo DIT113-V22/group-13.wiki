@@ -7,8 +7,8 @@ Appropriate documentation for the project shall be included where fitting in the
 ## Functional Requirements
 1. The project shall provide a [user manual](https://github.com/DIT113-V22/group-13/wiki/User-Manual).
 2. The project shall provide a demonstration video.
-3. Each milestone shall have a descriptive text that explains its rationale and functionalities.
+3. Each milestone wiki shall have a descriptive text that explains its rationale and functionalities.
 4. The project shall provide an [installation guide](https://github.com/DIT113-V22/group-13/wiki/Installation-Guide)
 
 ## Non-Functional Requirements
-1. The documentation shall be throughout; every user shall be able to execute and utilize all functionality of the application by reading the user manual and reading a demonstration video.
+1. The documentation shall be clear; every user shall be able to execute and utilize all functionality of the application by reading the user manual and reading a demonstration video.
