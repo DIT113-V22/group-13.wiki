@@ -57,7 +57,7 @@ When opened, the application should look as the following Image:
 
  ## Testing enviroment
  To get a better understanding of the different uses that this software offers, we developed a testing environment based on the neighbourhood of Gothenburg called **[Inom Vallgraven](https://www.google.com/maps/place/Inom+Vallgraven,+Gotemburgo/@57.7039778,11.9514769,14z/data=!4m5!3m4!1s0x464ff368a2410f03:0x71b0c1e1cef80fe1!8m2!3d57.7022551!4d11.9615896)** . When installed using the [Installation Guide](https://github.com/DIT113-V22/group-13), the user can freely roam around the map, and test the assisted driving functionality in real life setting with moving obstacles
-  ![alt text](https://github.com/DIT113-V22/group-13/blob/78-user-manual/Documentation/images/Map.png)
+  ![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/Map.png)
 
 ## Sensors
 In order to develop the assisted driving features, the **MQTT_Joystick_Car** includes **GP2D120 Infrared Sensors** that are distributed all around the car, with some of them pointing straight and the rest pointing to the surface around the vehicle. 
