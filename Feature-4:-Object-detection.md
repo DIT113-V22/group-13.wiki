@@ -5,12 +5,13 @@ Provide sensors to the car so that it is able to detect objects in its surroundi
 Now that we have a driving car and maps with different obstacle objects we need to make sure that the car is able to detect all of these. This will be done by adding infrared sensors to the car. The infrared sensors are located on the front, back and the sides of the car. On the front of the car there are in total 5 sensors, they are in a straight angle from the car, this is also how the sensors look on the back of the car. The sensors that are in a straight angle are used for detecting objects in the cars current path. The sensors on the side are at a straight angle and detects objects that are next to the car. 
 
 ## Functional Requirements:
-1. The car shall have sensors on the front, back and sides of the car
-2. The car shall be able to detect objects with the sensors implemented in 4.1.
+1. [The car shall have sensors on the front, back and sides of the car.](https://github.com/DIT113-V22/group-13/issues/30)
+2. [The car shall be able to detect objects with the sensors implemented in 4.1.](https://github.com/DIT113-V22/group-13/issues/31)
 
 
 ## Non-Functional Requirements:
 1. The sensors shall give accurate and reliable information on nearby obstacles.
+> Note: quality requirement manually tested prior to merge with MASTER
 
 ## Finished product:
 ![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/sensors.png)
