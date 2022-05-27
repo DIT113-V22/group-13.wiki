@@ -12,7 +12,7 @@ The maps shall include features and elements that will be able to test all of th
 2. The SMCE shall implement the maps from FR 3.1.
 3. The map shall be navigable with the features implemented in milestone 1 and milestone 2.
 4. The car shall respawn if it would happen to fall off the map.
-5. The moving obstacles shall be able to displace the cars position
+5. The moving obstacles shall be able to displace the car's position
 
 ### Non-Functional Requirements:
 1. The location, distance and boundaries of fixed and moving obstacles should be clear and consistent with emulator physics and the user's perspective.
