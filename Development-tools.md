@@ -1,14 +1,14 @@
-// This page is regularly being updated!
+# The following software tools have been used to develop the different components of our project
 
-### Arduino
+- ### Arduino
 
-### SmartCar platform
+- ### SmartCar platform
 
-### SMCE-gd
+- ### SMCE-gd
 
-### MQTT
+- ### MQTT
 
-### Godot
+- ### Godot
 
-### Blender
+- ### Blender
 
