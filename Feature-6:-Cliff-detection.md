@@ -11,3 +11,6 @@ For the car to able to detect steep declines/cliff-like objects it needs to be m
 
 ## Non-Functional Requirements:
 1. The sensors shall give accurate and reliable information.
+
+## Finished product:
+![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/moresensors.png)
