@@ -11,3 +11,6 @@ Now that we have a driving car and maps with different obstacle objects we need 
 
 ## Non-Functional Requirements:
 1. The sensors shall give accurate and reliable information on nearby obstacles.
+
+## Finished product:
+![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/sensors.png)
