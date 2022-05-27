@@ -21,3 +21,4 @@ To ensure that our car has all the abovementioned functionalities, they are spli
 
 ### Non-Functional Requirements
 1. The car shall be responsive to user input.
+>Note: quality requirement is included in every user story
