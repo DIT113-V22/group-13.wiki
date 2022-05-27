@@ -19,4 +19,4 @@ For the last, the controller should be connected to the emulator. To do this, we
 1. The car shall be responsive to user input from the application.
 
 ## Finished product:
-[alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/Application.png)
+![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/Application.png)
