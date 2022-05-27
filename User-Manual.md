@@ -18,7 +18,7 @@ The following page includes instructions on how to make use of the software deve
 Once and only once the steps in the [Installation Guide](https://github.com/DIT113-V22/group-13) are completed, the user may run the application.
 When opened, the application should look as the following Image:
 
-![alt text](https://github.com/DIT113-V22/group-13/blob/78-user-manual/Documentation/images/Application.png)
+[alt text](https://github.com/DIT113-V22/group-13/blob/78-user-manual/Documentation/images/Application.png)
 
 
 
