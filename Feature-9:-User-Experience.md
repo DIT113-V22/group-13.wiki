@@ -1,8 +1,8 @@
 ## Objective
-Refine existing features to improve the user experience.
+To refine existing features to improve the user experience.
 
 ## Description
-Existing features of the application are improved by changing and adding things to them. The UI shall be changed to look nicer for the user. The connection between the android application and the smce will be changed to a local broker instead of a public one to avoid delay on the input from the user. The joystick implementation will also be changed to not be as reactive to changes to its position. The joystick will be split up into section to make it easier to go in the desired direction.
+Existing features of the application are improved by changing and adding changes to them. The UI has been improved so that it looks nicer, and easy to use for the user. The connection between the Android application and the SMCE, which previously was implemented by using a public broker, has been improved by introducing a local broker. As a local broker tends to create more stable connections with less delay, it will provide the user with a smoother driving environment. The joystick implementation has also been refined to not be as reactive to changes to its position in its movement forward/backwards.
 
 ## Functional Requirements:
 1. [The app shall be able to use a local broker for its MQTT Connection.](https://github.com/DIT113-V22/group-13/issues/77)
