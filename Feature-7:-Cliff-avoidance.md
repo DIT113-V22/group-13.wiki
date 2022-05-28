@@ -10,4 +10,4 @@ With the angled sensors that have been implemented, the car now comes to a stop 
 
 ## Non-Functional Requirements:
 1. The sensors shall give accurate and reliable information on nearby cliffs.
-> Note: quality requirement manually tested prior to merge with MASTER
+> Note: Quality requirement manually tested prior to merge with MASTER
