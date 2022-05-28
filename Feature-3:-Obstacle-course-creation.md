@@ -3,7 +3,7 @@ Create maps with obstacles to test the features of the car.
 ## Description
 Now that we have a vehicle with basic functionalities ready, it's time to create our first map to further develop our functionalities! The map has fixed obstacles to resemble an obstacle course. As there is a technical limitation of what a car in an emulator can do, we got an inspiration from racing games and designed the car to move like in a game. 
 
-The maps shall include features and elements that will be able to test all of the assisted driving features. Therefore the maps include still-standing obstacles as well as like cliff-like objects, these two different types of obstacles will be handled by the assisted driving features and because of that you will be able to navigate through these maps with ease.   
+The maps shall include features and elements that will be able to test all of the assisted driving features. Therefore, the maps include still-standing obstacles as well as cliff-like object. Thanks to the assisted driving features, you will be able to navigate through these maps with ease!
 
 
 ## Requirements
