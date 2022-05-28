@@ -6,7 +6,7 @@ The car can drive on a map that resembles the area 'Inom Vallgraven' in Gothenbu
 
 ## Functional Requirements
 1. The user shall be able drive the car in a map based on a real place that simulates a real driving scenario.
-> Note: functional requirement added in the following linked requirements
+> Note: Functional requirement added in the following linked requirements
 
 ## Non-Functional Requirements
 1. [The map shall include a road](https://github.com/DIT113-V22/group-13/issues/64)
