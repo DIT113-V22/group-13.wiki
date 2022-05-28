@@ -1,5 +1,6 @@
-![](https://github.com/DIT113-V22/group-13/blob/master/misc/snaildrive.png)
 # Welcome to the SnailDrive wiki!
+![](https://github.com/DIT113-V22/group-13/blob/master/misc/snaildrive.png)
+
 
 # About SnailDrive Project
 The SnailDrive is an open source project based on the [SmartCar Platform](https://github.com/platisd/smartcar_shield/wiki). The SmartCar platform contains with a miniature vehicle and robotics platform based on Arduino and the Smartcar shield libraries for vehicle modifications. In the SmartCar emulator the platform provides, the SnailDrive project has been developed with its unique driver-assistance features.
