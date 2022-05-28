@@ -1,8 +1,8 @@
 ## Objective
-Mod the car to have angled sensors.
+To modify the car to have angled sensors.
 
 ## Description
-For the car to able to detect steep declines/cliff-like objects it needs to be modded to include angled sensors. Therefore 5 additional sensors are added both to the front and the back of the car that are angled downwards. These sensors will be able to detect if the car is approaching a steep decline/cliff. 
+Imagine yourself driving on a coast - the view would be great, but you would worry about falling off the cliff right next to your car. As in the real-life no one want to fall off the cliff, our project also provides functions to be able to detect these cliffs. For the car to able to detect steep declines/cliff-like objects, it needs to be modified to include downward-angled sensors. Therefore, five additional sensors are added both to the front and the back of the car that are angled downwards. These sensors will send an information to the program when the car is approaching a steep decline/cliff. 
 
 ## Functional Requirements:
 1. [The car emulator mod shall allow the sensors to be angled.](https://github.com/DIT113-V22/group-13/issues/41)
