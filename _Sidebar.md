@@ -1,1 +1,15 @@
-Test: will be updated
+* [Home](https://github.com/DIT113-V22/group-13/wiki)
+* [Installation Guide](https://github.com/DIT113-V22/group-13/wiki/Installation-Guide)
+* [User Manual](https://github.com/DIT113-V22/group-13/wiki/User-Manual)
+* [Project Milestones](https://github.com/DIT113-V22/group-13/wiki/Project-Milestones)
+    * [1. Car mobility](https://github.com/DIT113-V22/group-13/wiki/Feature-1:-Car-mobility)
+    * [2. Graphical user interface](https://github.com/DIT113-V22/group-13/wiki/Feature-2:-Graphical-user-interface)
+    * [3. Obstacle course creation](https://github.com/DIT113-V22/group-13/wiki/Feature-3:-Obstacle-course-creation)
+    * [4. Object detection](https://github.com/DIT113-V22/group-13/wiki/Feature-4:-Object-detection)
+    * [5. Object avoidance](https://github.com/DIT113-V22/group-13/wiki/Feature-5:-Object-avoidance)
+    * [6. Cliff detection](https://github.com/DIT113-V22/group-13/wiki/Feature-6:-Cliff-detection)
+    * [7. Cliff avoidance](https://github.com/DIT113-V22/group-13/wiki/Feature-7:-Cliff-avoidance)
+    * [8. 3D modeling](https://github.com/DIT113-V22/group-13/wiki/Feature-8:-3D-modeling)
+    * [9. User experience](https://github.com/DIT113-V22/group-13/wiki/Feature-9:-User-Experience)
+    * [10. Project documentation](https://github.com/DIT113-V22/group-13/wiki/Feature-10:-Project-documentation)
+
