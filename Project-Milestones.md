@@ -11,11 +11,13 @@ Before starting each sprint, the project team came up with the sprint plans as w
 
 
 # Milestone Description
-* Car mobility
-* Graphical user interface
-* Obstacle course creation
-* Object detection
-* Object avoidance
-* Cliff detection
-* Cliff avoidance
-* 3D modeling
+* [Car mobility](https://github.com/DIT113-V22/group-13/wiki/Feature-1:-Car-mobility)
+* [Graphical user interface](https://github.com/DIT113-V22/group-13/wiki/Feature-2:-Graphical-user-interface)
+* [Obstacle course creation](https://github.com/DIT113-V22/group-13/wiki/Feature-3:-Obstacle-course-creation)
+* [Object detection](https://github.com/DIT113-V22/group-13/wiki/Feature-4:-Object-detection)
+* [Object avoidance](https://github.com/DIT113-V22/group-13/wiki/Feature-5:-Object-avoidance)
+* [Cliff detection](https://github.com/DIT113-V22/group-13/wiki/Feature-6:-Cliff-detection)
+* [Cliff avoidance](https://github.com/DIT113-V22/group-13/wiki/Feature-7:-Cliff-avoidance)
+* [3D modeling](https://github.com/DIT113-V22/group-13/wiki/Feature-8:-3D-modeling)
+* [User experience](https://github.com/DIT113-V22/group-13/wiki/Feature-9:-User-Experience)
+* [Project documentation](https://github.com/DIT113-V22/group-13/wiki/Feature-10:-Project-documentation)
