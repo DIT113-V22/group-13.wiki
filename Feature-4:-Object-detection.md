@@ -13,5 +13,4 @@ Now that we have a driving car and maps with different obstacles, we need to mak
 1. The sensors shall give accurate and reliable information on nearby obstacles.
 > Note: quality requirement manually tested prior to merge with MASTER
 
-## Finished product:
-![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/sensors.png)
+
