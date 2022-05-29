@@ -14,4 +14,4 @@ Imagine yourself driving on a coast - the view would be great, but you would wor
 > Note: this requirement was manually tested prior to merge with MASTER
 
 ## Finished product:
-![alt text](https://github.com/DIT113-V22/group-13/blob/master/Documentation/images/moresensors.png)
+![image](https://user-images.githubusercontent.com/90850693/170859910-b93970a9-5da7-44c1-8a52-70e5ab2a406c.png)
